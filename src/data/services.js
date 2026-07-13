@@ -1,0 +1,52 @@
+export const services = [
+  {
+    id: 'brand',
+    name: 'Brand System',
+    short: 'Brand',
+    pack: 'Cereal box',
+    model: '/models/brand-box.glb',
+    price: 4800,
+    barcode: '8 60214 00480 3',
+    description: 'Strategy, identity, voice, and a practical kit your whole team can use.',
+    ingredients: ['Positioning', 'Identity', 'Voice', 'Guidelines'],
+  },
+  {
+    id: 'web',
+    name: 'Web Design',
+    short: 'Web',
+    pack: 'Milk carton',
+    model: '/models/web-carton.glb',
+    price: 7200,
+    barcode: '8 60214 00720 0',
+    description: 'Clear product thinking, expressive interface design, and a responsive build.',
+    ingredients: ['UX direction', 'UI system', 'React build', 'Launch'],
+  },
+  {
+    id: 'motion',
+    name: '3D and Motion',
+    short: '3D',
+    pack: 'Studio can',
+    model: '/models/motion-can.glb',
+    price: 5600,
+    barcode: '8 60214 00560 2',
+    description: 'Objects, loops, and launch films designed to make the product feel tangible.',
+    ingredients: ['Art direction', '3D assets', 'Motion', 'Delivery'],
+  },
+  {
+    id: 'campaign',
+    name: 'Campaign Lab',
+    short: 'Campaign',
+    pack: 'Foil pouch',
+    model: '/models/campaign-pouch.glb',
+    price: 3900,
+    barcode: '8 60214 00390 5',
+    description: 'A focused campaign idea with the assets needed to put it into the world.',
+    ingredients: ['Concept', 'Key visual', 'Social kit', 'Rollout'],
+  },
+]
+
+export const money = new Intl.NumberFormat('en-US', {
+  style: 'currency',
+  currency: 'USD',
+  maximumFractionDigits: 0,
+})
